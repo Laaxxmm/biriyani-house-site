@@ -4,7 +4,7 @@ import { useState, useRef, useEffect } from "react";
 import { motion, useScroll, useTransform, useInView, AnimatePresence } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
-import { Check, Mail, User, ChevronRight, Star, Calendar, Phone, MapPin } from "lucide-react";
+import { Check, Mail, User, ChevronRight, Star, Calendar, Phone, MapPin, Briefcase } from "lucide-react";
 
 interface CateringPackagesProps {
   packages: {

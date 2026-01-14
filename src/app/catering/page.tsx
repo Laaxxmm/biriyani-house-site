@@ -349,7 +349,7 @@ const Page: React.FC = () => {
       id: 4,
       name: "Family Gatherings",
       description: "Enjoy quality time with your family over a flavorful meal.",
-      icon: <Users size={48} />,
+      icon: <User size={48} />,
     },
   ];
 
